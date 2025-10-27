@@ -9,11 +9,13 @@ html {
 body {
     margin: 0;
     padding: 0;
- }
+}
 
- #hero-section {
+#hero-section {
     width: 100%;
-    height: 500px;
+    min-height: 500px;
+    margin: 0;
+    padding: 0;
     background-color: #1f2937;
     color: #f9faf8;
     display: flex;
@@ -21,63 +23,64 @@ body {
     justify-content: start;
     align-items: center;
     row-gap: 50px;
- }
+}
 
- .navbar {
+.navbar {
     width: 70%;
     height: 80px;
     display: flex;
     justify-content: space-between;
     align-items: center;
- }
- .navbar header {
+}
+ 
+.navbar header {
     font-size: 24px;
- }
+}
 
- .navbar .nav-link {
+.navbar .nav-link {
     width: 40%;
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
     align-items: center;
     list-style-type: none;
- }
+}
 
- .nav-link a{
+.nav-link a{
     text-decoration: none;
     color: inherit;
     display: inline-block;
     transition: transform 0.2s ease-in-out;
- }
+}
 
-  .nav-link a:hover {
+.nav-link a:hover {
     transform: scale(1.1);
- }
+}
 
- .welcome-section{
+.welcome-section{
     width: 70%;
     height: 300px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: start;
- }
+}
 
 .hero-text {
     width: 45%;
 }
 
- .hero-text h1{
+.hero-text h1{
     font-size: 48px;
     font-weight: 900;
- }
+}
 
-  .hero-text p{
+.hero-text p{
     font-size: 18px;
     color: #e5e7eb;
- }
+}
 
- .sign-up-button {
+.sign-up-button {
     display: inline-block;
     width: 120px;
     height: 30px;
@@ -87,17 +90,69 @@ body {
     border-radius: 7px;
     text-decoration: none;
     color: inherit;
- }
+}
 
- .hero-image {
+.hero-image {
     width: 45%;
     height: 100%;
     background-color: gray;
- }
+}
 
- .hero-image img {
+.hero-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
- }
+}
+
+#information {
+    background-color: white;
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#information h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+}
+
+#information .imgs-container {
+    width: 70%;
+    height: 250px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.imgs-container .img-tile {
+    height: 100%;
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.imgs-container .img-tile .img-placeholder {
+    border: 3px solid #3882f6;
+    height: 70%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border-radius: 15px;
+    background-color: white;
+}
+
+.imgs-container .img-tile p {
+    height: 28%;
+    width: 90%;
+    margin: 0;
+    padding: 0;
+    font-size: .9rem;
+    color: #1f2937;
+}
 
