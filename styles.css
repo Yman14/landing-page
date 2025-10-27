@@ -104,22 +104,22 @@ body {
     object-fit: cover;
 }
 
-#information {
+#information-section {
     background-color: white;
     width: 100%;
-    min-height: 400px;
+    min-height: 500px;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-#information h2 {
+#information-section h2 {
     font-size: 36px;
     font-weight: 900;
     color: #1f2937;
 }
 
-#information .imgs-container {
+#information-section .imgs-container {
     width: 70%;
     height: 250px;
     display: flex;
@@ -155,4 +155,40 @@ body {
     font-size: .9rem;
     color: #1f2937;
 }
+
+#quote-section {
+    width: 100%;
+    min-height: 400px;
+    background-color: #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+}
+
+.quote-container {
+    width: 70%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.quote-text {
+    width: 70%;
+    height: auto;
+}
+
+.quote-author {
+    width: 70%;
+    text-align: right;
+    font-size: 26px;
+    font-weight: 900;
+}
+
 
